@@ -1,0 +1,74 @@
+{
+  "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "model": "models/Qwen2.5-1.5B-Instruct",
+  "config": {
+    "output_dir": "checkpoints/grpo",
+    "reward_variant": "full",
+    "group_size": 4,
+    "batch_prompts": 2,
+    "steps": 12,
+    "lr": 1e-05,
+    "max_new_tokens": 96,
+    "temperature": 0.9,
+    "clip_eps": 0.2,
+    "seed": 7,
+    "lora_r": 16,
+    "lora_alpha": 32
+  },
+  "baseline": {
+    "n": 24,
+    "parse_rate": 1.0,
+    "tool_accuracy": 1.0,
+    "arg_name_accuracy": 1.0,
+    "arg_value_accuracy": 0.9583333333333334,
+    "exact_match": 0.875
+  },
+  "after_grpo": {
+    "n": 24,
+    "parse_rate": 1.0,
+    "tool_accuracy": 1.0,
+    "arg_name_accuracy": 1.0,
+    "arg_value_accuracy": 0.9583333333333334,
+    "exact_match": 0.875
+  },
+  "reward_ablation_on_post_completions": {
+    "full": 0.9917,
+    "format_only": 1.0,
+    "correctness_only": 0.9833,
+    "bundled_match": 0.875,
+    "jaccard_tool": 1.0,
+    "weighted_fine": 0.9867,
+    "no_length": 0.9917,
+    "length_bonus": 1.0131,
+    "format_dominant": 0.995
+  },
+  "self_evolution": {
+    "total": 96,
+    "kept": 96,
+    "acceptance_rate": 1.0
+  },
+  "training_log": [
+    {
+      "step": 0,
+      "mean_reward": 0.6000000238418579,
+      "reward_std": 0.4000000059604645,
+      "loss": -0.0,
+      "elapsed_s": 4.8
+    },
+    {
+      "step": 10,
+      "mean_reward": 0.6000000238418579,
+      "reward_std": 0.4000000059604645,
+      "loss": -0.0,
+      "elapsed_s": 48.9
+    },
+    {
+      "step": 11,
+      "mean_reward": 0.59375,
+      "reward_std": 0.41566023230552673,
+      "loss": -1.0837956666946411,
+      "elapsed_s": 53.5
+    }
+  ],
+  "elapsed_s": 103.8
+}

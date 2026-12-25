@@ -1,0 +1,1998 @@
+{
+  "total": 160,
+  "kept": 154,
+  "acceptance_rate": 0.9625,
+  "trajectories": [
+    {
+      "prompt": "What is the current weather in Shanghai in fahrenheit? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Shanghai\", \"unit\": \"F\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Shanghai",
+          "unit": "fahrenheit"
+        }
+      },
+      "reward": 0.9
+    },
+    {
+      "prompt": "What is the current weather in Shanghai in fahrenheit? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Shanghai\", \"unit\": \"fahrenheit\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Shanghai",
+          "unit": "fahrenheit"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Shanghai in fahrenheit? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Shanghai\", \"unit\": \"fahrenheit\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Shanghai",
+          "unit": "fahrenheit"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Shanghai in fahrenheit? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Shanghai\", \"unit\": \"fahrenheit\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Shanghai",
+          "unit": "fahrenheit"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest CNY price of NVDA stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"NVDA\", \"currency\": \"CNY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "NVDA",
+          "currency": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest CNY price of NVDA stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"NVDA\", \"currency\": \"CNY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "NVDA",
+          "currency": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest CNY price of NVDA stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"NVDA\", \"currency\": \"CNY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "NVDA",
+          "currency": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest CNY price of NVDA stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"NVDA\", \"currency\": \"CNY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "NVDA",
+          "currency": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 13 EUR into KRW.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 13.0, \"src\": \"EUR\", \"dst\": \"KRW\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 13,
+          "src": "EUR",
+          "dst": "KRW"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 13 EUR into KRW.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 13.0, \"src\": \"EUR\", \"dst\": \"KRW\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 13,
+          "src": "EUR",
+          "dst": "KRW"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 13 EUR into KRW.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 13.0, \"src\": \"EUR\", \"dst\": \"KRW\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 13,
+          "src": "EUR",
+          "dst": "KRW"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 13 EUR into KRW.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 13.0, \"src\": \"EUR\", \"dst\": \"KRW\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 13,
+          "src": "EUR",
+          "dst": "KRW"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Design review' on 2026-12-18 with Eve, Grace, Dave.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Design review\", \"date\": \"2026-12-18\", \"participants\": [\"Eve\", \"Grace\", \"Dave\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Design review",
+          "date": "2026-12-18",
+          "participants": [
+            "Eve",
+            "Grace",
+            "Dave"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Design review' on 2026-12-18 with Eve, Grace, Dave.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Design review\", \"date\": \"2026-12-18\", \"participants\": [\"Eve\", \"Grace\", \"Dave\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Design review",
+          "date": "2026-12-18",
+          "participants": [
+            "Eve",
+            "Grace",
+            "Dave"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Design review' on 2026-12-18 with Eve, Grace, Dave.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Design review\", \"date\": \"2026-12-18\", \"participants\": [\"Eve\", \"Grace\", \"Dave\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Design review",
+          "date": "2026-12-18",
+          "participants": [
+            "Eve",
+            "Grace",
+            "Dave"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Design review' on 2026-12-18 with Eve, Grace, Dave.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Design review\", \"date\": \"2026-12-18\", \"participants\": [\"Eve\", \"Grace\", \"Dave\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Design review",
+          "date": "2026-12-18",
+          "participants": [
+            "Eve",
+            "Grace",
+            "Dave"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2021 research papers about GRPO.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"GRPO\", \"year\": 2021}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "GRPO",
+          "year": 2021
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2021 research papers about GRPO.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"GRPO\", \"year\": 2021}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "GRPO",
+          "year": 2021
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2021 research papers about GRPO.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"GRPO\", \"year\": 2021}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "GRPO",
+          "year": 2021
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2021 research papers about GRPO.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"GRPO\", \"year\": 2021}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "GRPO",
+          "year": 2021
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(11)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(11)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(11)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(11)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(11)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(11)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(11)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(11)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(11)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(11)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(11)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(11)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to ops@example.org with subject 'Invoice' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"ops@example.org\", \"subject\": \"Invoice\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "ops@example.org",
+          "subject": "Invoice",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to ops@example.org with subject 'Invoice' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"ops@example.org\", \"subject\": \"Invoice\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "ops@example.org",
+          "subject": "Invoice",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to ops@example.org with subject 'Invoice' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"ops@example.org\", \"subject\": \"Invoice\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "ops@example.org",
+          "subject": "Invoice",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to ops@example.org with subject 'Invoice' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"ops@example.org\", \"subject\": \"Invoice\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "ops@example.org",
+          "subject": "Invoice",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from London to Shenzhen on 2027-01-04.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"London\", \"destination\": \"Shenzhen\", \"date\": \"2027-01-04\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "London",
+          "destination": "Shenzhen",
+          "date": "2027-01-04"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from London to Shenzhen on 2027-01-04.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"London\", \"destination\": \"Shenzhen\", \"date\": \"2027-01-04\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "London",
+          "destination": "Shenzhen",
+          "date": "2027-01-04"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from London to Shenzhen on 2027-01-04.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"London\", \"destination\": \"Shenzhen\", \"date\": \"2027-01-04\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "London",
+          "destination": "Shenzhen",
+          "date": "2027-01-04"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from London to Shenzhen on 2027-01-04.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"London\", \"destination\": \"Shenzhen\", \"date\": \"2027-01-04\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "London",
+          "destination": "Shenzhen",
+          "date": "2027-01-04"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Berlin in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Berlin\", \"unit\": \"Celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Berlin",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Berlin in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Berlin\", \"unit\": \"celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Berlin",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Berlin in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Berlin\", \"unit\": \"celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Berlin",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Berlin in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Berlin\", \"unit\": \"Celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Berlin",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest JPY price of BABA stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"BABA\", \"currency\": \"JPY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "BABA",
+          "currency": "JPY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest JPY price of BABA stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"BABA\", \"currency\": \"JPY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "BABA",
+          "currency": "JPY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest JPY price of BABA stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"BABA\", \"currency\": \"JPY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "BABA",
+          "currency": "JPY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest JPY price of BABA stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"BABA\", \"currency\": \"JPY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "BABA",
+          "currency": "JPY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 27 CNY into GBP.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 27.0, \"src\": \"CNY\", \"dst\": \"GBP\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 27,
+          "src": "CNY",
+          "dst": "GBP"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 27 CNY into GBP.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 27.0, \"src\": \"CNY\", \"dst\": \"GBP\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 27,
+          "src": "CNY",
+          "dst": "GBP"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 27 CNY into GBP.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 27.0, \"src\": \"CNY\", \"dst\": \"GBP\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 27,
+          "src": "CNY",
+          "dst": "GBP"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 27 CNY into GBP.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 27.0, \"src\": \"CNY\", \"dst\": \"GBP\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 27,
+          "src": "CNY",
+          "dst": "GBP"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Paper reading' on 2026-12-23 with Carol, Frank, Bob, Heidi.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Paper reading\", \"date\": \"2026-12-23\", \"participants\": [\"Carol\", \"Frank\", \"Bob\", \"Heidi\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Paper reading",
+          "date": "2026-12-23",
+          "participants": [
+            "Carol",
+            "Frank",
+            "Bob",
+            "Heidi"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Paper reading' on 2026-12-23 with Carol, Frank, Bob, Heidi.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Paper reading\", \"date\": \"2026-12-23\", \"participants\": [\"Carol\", \"Frank\", \"Bob\", \"Heidi\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Paper reading",
+          "date": "2026-12-23",
+          "participants": [
+            "Carol",
+            "Frank",
+            "Bob",
+            "Heidi"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Paper reading' on 2026-12-23 with Carol, Frank, Bob, Heidi.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Paper reading\", \"date\": \"2026-12-23\", \"participants\": [\"Carol\", \"Frank\", \"Bob\", \"Heidi\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Paper reading",
+          "date": "2026-12-23",
+          "participants": [
+            "Carol",
+            "Frank",
+            "Bob",
+            "Heidi"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Paper reading' on 2026-12-23 with Carol, Frank, Bob, Heidi.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Paper reading\", \"date\": \"2026-12-23\", \"participants\": [\"Carol\", \"Frank\", \"Bob\", \"Heidi\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Paper reading",
+          "date": "2026-12-23",
+          "participants": [
+            "Carol",
+            "Frank",
+            "Bob",
+            "Heidi"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2026 research papers about graphrag.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"graphrag\", \"year\": 2026}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "graphrag",
+          "year": 2026
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2026 research papers about graphrag.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"graphrag\", \"year\": 2026}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "graphrag",
+          "year": 2026
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2026 research papers about graphrag.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"graphrag\", \"year\": 2026}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "graphrag",
+          "year": 2026
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2026 research papers about graphrag.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"graphrag\", \"year\": 2026}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "graphrag",
+          "year": 2026
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(23)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(23)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(23)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(23)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(23)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(23)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(23)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(23)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(23)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(23)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(23)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(23)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to ops@example.org with subject 'Invoice' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"ops@example.org\", \"subject\": \"Invoice\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "ops@example.org",
+          "subject": "Invoice",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to ops@example.org with subject 'Invoice' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"ops@example.org\", \"subject\": \"Invoice\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "ops@example.org",
+          "subject": "Invoice",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to ops@example.org with subject 'Invoice' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"ops@example.org\", \"subject\": \"Invoice\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "ops@example.org",
+          "subject": "Invoice",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to ops@example.org with subject 'Invoice' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"ops@example.org\", \"subject\": \"Invoice\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "ops@example.org",
+          "subject": "Invoice",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from Berlin to Seoul on 2027-01-27.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"Berlin\", \"destination\": \"Seoul\", \"date\": \"2027-01-27\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "Berlin",
+          "destination": "Seoul",
+          "date": "2027-01-27"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from Berlin to Seoul on 2027-01-27.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"Berlin\", \"destination\": \"Seoul\", \"date\": \"2027-01-27\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "Berlin",
+          "destination": "Seoul",
+          "date": "2027-01-27"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from Berlin to Seoul on 2027-01-27.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"Berlin\", \"destination\": \"Seoul\", \"date\": \"2027-01-27\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "Berlin",
+          "destination": "Seoul",
+          "date": "2027-01-27"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from Berlin to Seoul on 2027-01-27.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"Berlin\", \"destination\": \"Seoul\", \"date\": \"2027-01-27\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "Berlin",
+          "destination": "Seoul",
+          "date": "2027-01-27"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Beijing in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Beijing\", \"unit\": \"celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Beijing",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Beijing in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Beijing\", \"unit\": \"celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Beijing",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Beijing in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Beijing\", \"unit\": \"celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Beijing",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest CNY price of AMD stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"AMD\", \"currency\": \"CNY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "AMD",
+          "currency": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest CNY price of AMD stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"AMD\", \"currency\": \"CNY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "AMD",
+          "currency": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest CNY price of AMD stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"AMD\", \"currency\": \"CNY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "AMD",
+          "currency": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest CNY price of AMD stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"AMD\", \"currency\": \"CNY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "AMD",
+          "currency": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 165 EUR into CNY.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 165.0, \"src\": \"EUR\", \"dst\": \"CNY\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 165,
+          "src": "EUR",
+          "dst": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 165 EUR into CNY.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 165.0, \"src\": \"EUR\", \"dst\": \"CNY\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 165,
+          "src": "EUR",
+          "dst": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 165 EUR into CNY.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 165.0, \"src\": \"EUR\", \"dst\": \"CNY\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 165,
+          "src": "EUR",
+          "dst": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 165 EUR into CNY.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 165.0, \"src\": \"EUR\", \"dst\": \"CNY\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 165,
+          "src": "EUR",
+          "dst": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Design review' on 2026-12-22 with Alice, Heidi, Bob.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Design review\", \"date\": \"2026-12-22\", \"participants\": [\"Alice\", \"Heidi\", \"Bob\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Design review",
+          "date": "2026-12-22",
+          "participants": [
+            "Alice",
+            "Heidi",
+            "Bob"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Design review' on 2026-12-22 with Alice, Heidi, Bob.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Design review\", \"date\": \"2026-12-22\", \"participants\": [\"Alice\", \"Heidi\", \"Bob\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Design review",
+          "date": "2026-12-22",
+          "participants": [
+            "Alice",
+            "Heidi",
+            "Bob"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Design review' on 2026-12-22 with Alice, Heidi, Bob.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Design review\", \"date\": \"2026-12-22\", \"participants\": [\"Alice\", \"Heidi\", \"Bob\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Design review",
+          "date": "2026-12-22",
+          "participants": [
+            "Alice",
+            "Heidi",
+            "Bob"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Design review' on 2026-12-22 with Alice, Heidi, Bob.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Design review\", \"date\": \"2026-12-22\", \"participants\": [\"Alice\", \"Heidi\", \"Bob\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Design review",
+          "date": "2026-12-22",
+          "participants": [
+            "Alice",
+            "Heidi",
+            "Bob"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2024 research papers about graphrag.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"graphrag\", \"year\": 2024}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "graphrag",
+          "year": 2024
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2024 research papers about graphrag.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"graphrag\", \"year\": 2024}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "graphrag",
+          "year": 2024
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2024 research papers about graphrag.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"graphrag\", \"year\": 2024}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "graphrag",
+          "year": 2024
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2024 research papers about graphrag.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"graphrag\", \"year\": 2024}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "graphrag",
+          "year": 2024
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(14)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(14)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(14)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(14)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(14)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(14)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(14)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(14)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(14)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(14)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(14)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(14)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to bob@example.com with subject 'Update' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"bob@example.com\", \"subject\": \"Update\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "bob@example.com",
+          "subject": "Update",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to bob@example.com with subject 'Update' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"bob@example.com\", \"subject\": \"Update\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "bob@example.com",
+          "subject": "Update",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to bob@example.com with subject 'Update' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"bob@example.com\", \"subject\": \"Update\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "bob@example.com",
+          "subject": "Update",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to bob@example.com with subject 'Update' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"bob@example.com\", \"subject\": \"Update\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "bob@example.com",
+          "subject": "Update",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from Singapore to Shanghai on 2027-01-15.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"Singapore\", \"destination\": \"Shanghai\", \"date\": \"2027-01-15\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "Singapore",
+          "destination": "Shanghai",
+          "date": "2027-01-15"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from Singapore to Shanghai on 2027-01-15.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"Singapore\", \"destination\": \"Shanghai\", \"date\": \"2027-01-15\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "Singapore",
+          "destination": "Shanghai",
+          "date": "2027-01-15"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Hangzhou in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Hangzhou\", \"unit\": \"celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Hangzhou",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Hangzhou in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Hangzhou\", \"unit\": \"celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Hangzhou",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Hangzhou in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Hangzhou\", \"unit\": \"celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Hangzhou",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Hangzhou in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Hangzhou\", \"unit\": \"celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Hangzhou",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest CNY price of META stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"META\", \"currency\": \"CNY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "META",
+          "currency": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest CNY price of META stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"META\", \"currency\": \"CNY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "META",
+          "currency": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest CNY price of META stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"META\", \"currency\": \"CNY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "META",
+          "currency": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest CNY price of META stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"META\", \"currency\": \"CNY\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "META",
+          "currency": "CNY"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 84 KRW into EUR.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 84, \"src\": \"KRW\", \"dst\": \"EUR\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 84,
+          "src": "KRW",
+          "dst": "EUR"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 84 KRW into EUR.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 84, \"src\": \"KRW\", \"dst\": \"EUR\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 84,
+          "src": "KRW",
+          "dst": "EUR"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Design review' on 2026-12-14 with Alice, Frank, Dave, Grace.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Design review\", \"date\": \"2026-12-14\", \"participants\": [\"Alice\", \"Frank\", \"Dave\", \"Grace\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Design review",
+          "date": "2026-12-14",
+          "participants": [
+            "Alice",
+            "Frank",
+            "Dave",
+            "Grace"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Design review' on 2026-12-14 with Alice, Frank, Dave, Grace.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Design review\", \"date\": \"2026-12-14\", \"participants\": [\"Alice\", \"Frank\", \"Dave\", \"Grace\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Design review",
+          "date": "2026-12-14",
+          "participants": [
+            "Alice",
+            "Frank",
+            "Dave",
+            "Grace"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Design review' on 2026-12-14 with Alice, Frank, Dave, Grace.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Design review\", \"date\": \"2026-12-14\", \"participants\": [\"Alice\", \"Frank\", \"Dave\", \"Grace\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Design review",
+          "date": "2026-12-14",
+          "participants": [
+            "Alice",
+            "Frank",
+            "Dave",
+            "Grace"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Design review' on 2026-12-14 with Alice, Frank, Dave, Grace.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Design review\", \"date\": \"2026-12-14\", \"participants\": [\"Alice\", \"Frank\", \"Dave\", \"Grace\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Design review",
+          "date": "2026-12-14",
+          "participants": [
+            "Alice",
+            "Frank",
+            "Dave",
+            "Grace"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2021 research papers about GRPO.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"GRPO\", \"year\": 2021}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "GRPO",
+          "year": 2021
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2021 research papers about GRPO.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"GRPO\", \"year\": 2021}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "GRPO",
+          "year": 2021
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2021 research papers about GRPO.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"GRPO\", \"year\": 2021}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "GRPO",
+          "year": 2021
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2021 research papers about GRPO.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"GRPO\", \"year\": 2021}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "GRPO",
+          "year": 2021
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(23)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(23)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(23)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(23)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(23)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(23)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(23)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(23)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(23)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(23)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(23)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(23)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to bob@example.com with subject 'Review' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"bob@example.com\", \"subject\": \"Review\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "bob@example.com",
+          "subject": "Review",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to bob@example.com with subject 'Review' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"bob@example.com\", \"subject\": \"Review\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "bob@example.com",
+          "subject": "Review",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to bob@example.com with subject 'Review' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"bob@example.com\", \"subject\": \"Review\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "bob@example.com",
+          "subject": "Review",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to bob@example.com with subject 'Review' and body 'Please review.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"bob@example.com\", \"subject\": \"Review\", \"body\": \"Please review.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "bob@example.com",
+          "subject": "Review",
+          "body": "Please review."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from Seoul to Tokyo on 2027-01-03.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"Seoul\", \"destination\": \"Tokyo\", \"date\": \"2027-01-03\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "Seoul",
+          "destination": "Tokyo",
+          "date": "2027-01-03"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from Seoul to Tokyo on 2027-01-03.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"Seoul\", \"destination\": \"Tokyo\", \"date\": \"2027-01-03\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "Seoul",
+          "destination": "Tokyo",
+          "date": "2027-01-03"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from Seoul to Tokyo on 2027-01-03.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"Seoul\", \"destination\": \"Tokyo\", \"date\": \"2027-01-03\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "Seoul",
+          "destination": "Tokyo",
+          "date": "2027-01-03"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from Seoul to Tokyo on 2027-01-03.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"Seoul\", \"destination\": \"Tokyo\", \"date\": \"2027-01-03\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "Seoul",
+          "destination": "Tokyo",
+          "date": "2027-01-03"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Guangzhou in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Guangzhou\", \"unit\": \"Celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Guangzhou",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Guangzhou in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Guangzhou\", \"unit\": \"celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Guangzhou",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Guangzhou in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Guangzhou\", \"unit\": \"celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Guangzhou",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "What is the current weather in Guangzhou in celsius? (now, not forecast)",
+      "completion": "{\"tool\": \"get_weather\", \"arguments\": {\"city\": \"Guangzhou\", \"unit\": \"celsius\"}}",
+      "gold": {
+        "tool": "get_weather",
+        "arguments": {
+          "city": "Guangzhou",
+          "unit": "celsius"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest EUR price of GOOGL stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"GOOGL\", \"currency\": \"EUR\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "GOOGL",
+          "currency": "EUR"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest EUR price of GOOGL stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"GOOGL\", \"currency\": \"EUR\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "GOOGL",
+          "currency": "EUR"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest EUR price of GOOGL stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"GOOGL\", \"currency\": \"EUR\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "GOOGL",
+          "currency": "EUR"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Check the latest EUR price of GOOGL stock (current price only).",
+      "completion": "{\"tool\": \"get_stock_price\", \"arguments\": {\"ticker\": \"GOOGL\", \"currency\": \"EUR\"}}",
+      "gold": {
+        "tool": "get_stock_price",
+        "arguments": {
+          "ticker": "GOOGL",
+          "currency": "EUR"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 13 EUR into KRW.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 13.0, \"src\": \"EUR\", \"dst\": \"KRW\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 13,
+          "src": "EUR",
+          "dst": "KRW"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 13 EUR into KRW.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 13.0, \"src\": \"EUR\", \"dst\": \"KRW\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 13,
+          "src": "EUR",
+          "dst": "KRW"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 13 EUR into KRW.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 13.0, \"src\": \"EUR\", \"dst\": \"KRW\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 13,
+          "src": "EUR",
+          "dst": "KRW"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Convert 13 EUR into KRW.",
+      "completion": "{\"tool\": \"convert_currency\", \"arguments\": {\"amount\": 13.0, \"src\": \"EUR\", \"dst\": \"KRW\"}}",
+      "gold": {
+        "tool": "convert_currency",
+        "arguments": {
+          "amount": 13,
+          "src": "EUR",
+          "dst": "KRW"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Sprint planning' on 2026-12-14 with Alice, Dave, Carol.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Sprint planning\", \"date\": \"2026-12-14\", \"participants\": [\"Alice\", \"Dave\", \"Carol\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Sprint planning",
+          "date": "2026-12-14",
+          "participants": [
+            "Alice",
+            "Dave",
+            "Carol"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Sprint planning' on 2026-12-14 with Alice, Dave, Carol.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Sprint planning\", \"date\": \"2026-12-14\", \"participants\": [\"Alice\", \"Dave\", \"Carol\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Sprint planning",
+          "date": "2026-12-14",
+          "participants": [
+            "Alice",
+            "Dave",
+            "Carol"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Sprint planning' on 2026-12-14 with Alice, Dave, Carol.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Sprint planning\", \"date\": \"2026-12-14\", \"participants\": [\"Alice\", \"Dave\", \"Carol\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Sprint planning",
+          "date": "2026-12-14",
+          "participants": [
+            "Alice",
+            "Dave",
+            "Carol"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Schedule a meeting titled 'Sprint planning' on 2026-12-14 with Alice, Dave, Carol.",
+      "completion": "{\"tool\": \"schedule_meeting\", \"arguments\": {\"title\": \"Sprint planning\", \"date\": \"2026-12-14\", \"participants\": [\"Alice\", \"Dave\", \"Carol\"]}}",
+      "gold": {
+        "tool": "schedule_meeting",
+        "arguments": {
+          "title": "Sprint planning",
+          "date": "2026-12-14",
+          "participants": [
+            "Alice",
+            "Dave",
+            "Carol"
+          ]
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2026 research papers about tool learning.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"tool learning\", \"year\": 2026}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "tool learning",
+          "year": 2026
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2026 research papers about tool learning.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"tool learning\", \"year\": 2026}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "tool learning",
+          "year": 2026
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Find 2026 research papers about tool learning.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"tool learning\", \"year\": 2026, \"limit\": 20}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "tool learning",
+          "year": 2026
+        }
+      },
+      "reward": 0.9833333333333334
+    },
+    {
+      "prompt": "Find 2026 research papers about tool learning.",
+      "completion": "{\"tool\": \"search_papers\", \"arguments\": {\"query\": \"tool learning\", \"year\": 2026}}",
+      "gold": {
+        "tool": "search_papers",
+        "arguments": {
+          "query": "tool learning",
+          "year": 2026
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(25)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(25)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(25)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(25)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(25)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(25)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(25)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(25)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(25)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Execute this Python snippet: print(sum(range(25)))",
+      "completion": "{\"tool\": \"run_python\", \"arguments\": {\"code\": \"print(sum(range(25)))\"}}",
+      "gold": {
+        "tool": "run_python",
+        "arguments": {
+          "code": "print(sum(range(25)))"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to bob@example.com with subject 'Report' and body 'Attach the report.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"bob@example.com\", \"subject\": \"Report\", \"body\": \"Attach the report.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "bob@example.com",
+          "subject": "Report",
+          "body": "Attach the report."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to bob@example.com with subject 'Report' and body 'Attach the report.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"bob@example.com\", \"subject\": \"Report\", \"body\": \"Attach the report.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "bob@example.com",
+          "subject": "Report",
+          "body": "Attach the report."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to bob@example.com with subject 'Report' and body 'Attach the report.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"bob@example.com\", \"subject\": \"Report\", \"body\": \"Attach the report.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "bob@example.com",
+          "subject": "Report",
+          "body": "Attach the report."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Send an email to bob@example.com with subject 'Report' and body 'Attach the report.'.",
+      "completion": "{\"tool\": \"send_email\", \"arguments\": {\"to\": \"bob@example.com\", \"subject\": \"Report\", \"body\": \"Attach the report.\"}}",
+      "gold": {
+        "tool": "send_email",
+        "arguments": {
+          "to": "bob@example.com",
+          "subject": "Report",
+          "body": "Attach the report."
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from Berlin to Shanghai on 2027-01-20.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"Berlin\", \"destination\": \"Shanghai\", \"date\": \"2027-01-20\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "Berlin",
+          "destination": "Shanghai",
+          "date": "2027-01-20"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from Berlin to Shanghai on 2027-01-20.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"Berlin\", \"destination\": \"Shanghai\", \"date\": \"2027-01-20\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "Berlin",
+          "destination": "Shanghai",
+          "date": "2027-01-20"
+        }
+      },
+      "reward": 1.0
+    },
+    {
+      "prompt": "Book a flight from Berlin to Shanghai on 2027-01-20.",
+      "completion": "{\"tool\": \"book_flight\", \"arguments\": {\"origin\": \"Berlin\", \"destination\": \"Shanghai\", \"date\": \"2027-01-20\"}}",
+      "gold": {
+        "tool": "book_flight",
+        "arguments": {
+          "origin": "Berlin",
+          "destination": "Shanghai",
+          "date": "2027-01-20"
+        }
+      },
+      "reward": 1.0
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "model": "models/Qwen2.5-1.5B-Instruct",
+  "config": {
+    "output_dir": "checkpoints/grpo",
+    "reward_variant": "full",
+    "group_size": 4,
+    "batch_prompts": 2,
+    "steps": 60,
+    "lr": 1e-05,
+    "max_new_tokens": 96,
+    "temperature": 0.9,
+    "clip_eps": 0.2,
+    "seed": 7,
+    "lora_r": 16,
+    "lora_alpha": 32
+  },
+  "baseline": {
+    "n": 80,
+    "parse_rate": 1.0,
+    "tool_accuracy": 0.9875,
+    "arg_name_accuracy": 0.9958333333333333,
+    "arg_value_accuracy": 0.9458333333333334,
+    "exact_match": 0.85
+  },
+  "after_grpo": {
+    "n": 80,
+    "parse_rate": 1.0,
+    "tool_accuracy": 0.9875,
+    "arg_name_accuracy": 0.9958333333333333,
+    "arg_value_accuracy": 0.98125,
+    "exact_match": 0.95
+  },
+  "reward_ablation_on_post_completions": {
+    "full": 0.9931,
+    "format_only": 1.0,
+    "correctness_only": 0.9863,
+    "bundled_match": 0.95,
+    "jaccard_tool": 0.9875,
+    "weighted_fine": 0.989,
+    "no_length": 0.9931,
+    "length_bonus": 1.014,
+    "format_dominant": 0.9959
+  },
+  "self_evolution": {
+    "total": 160,
+    "kept": 154,
+    "acceptance_rate": 0.9625
+  },
+  "training_log": [
+    {
+      "step": 0,
+      "mean_reward": 0.5479166507720947,
+      "reward_std": 0.4534924328327179,
+      "loss": -0.5883432626724243,
+      "elapsed_s": 4.8
+    },
+    {
+      "step": 10,
+      "mean_reward": 0.6000000238418579,
+      "reward_std": 0.4000000059604645,
+      "loss": -0.0,
+      "elapsed_s": 52.4
+    },
+    {
+      "step": 20,
+      "mean_reward": 0.6000000238418579,
+      "reward_std": 0.4000000059604645,
+      "loss": -0.0,
+      "elapsed_s": 99.9
+    },
+    {
+      "step": 30,
+      "mean_reward": 0.6000000238418579,
+      "reward_std": 0.4000000059604645,
+      "loss": -0.0,
+      "elapsed_s": 147.1
+    },
+    {
+      "step": 40,
+      "mean_reward": 0.6000000238418579,
+      "reward_std": 0.4000000059604645,
+      "loss": -0.0,
+      "elapsed_s": 194.9
+    },
+    {
+      "step": 50,
+      "mean_reward": 0.5916666984558105,
+      "reward_std": 0.39219820499420166,
+      "loss": -0.03241029381752014,
+      "elapsed_s": 242.9
+    },
+    {
+      "step": 59,
+      "mean_reward": 0.6000000238418579,
+      "reward_std": 0.4000000059604645,
+      "loss": -0.0,
+      "elapsed_s": 286.1
+    }
+  ],
+  "elapsed_s": 420.3
+}
