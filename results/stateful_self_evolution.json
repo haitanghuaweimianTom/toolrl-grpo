@@ -1,0 +1,17 @@
+{
+  "total": 160,
+  "reward_only_kept": 9,
+  "kept": 5,
+  "acceptance_rate": 0.03125,
+  "calibration": {
+    "threshold": 0.9,
+    "empirical_risk": 0.0,
+    "upper_bound": 0.014288,
+    "target_risk": 0.1,
+    "n": 160,
+    "calibrated": true,
+    "test": "clopper_pearson_ltt"
+  },
+  "mean_risk": 0.661562,
+  "suite": "stateful"
+}

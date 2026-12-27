@@ -12,6 +12,8 @@ import json
 import re
 from typing import Any
 
+EXTENDED_REWARD_VARIANTS = []  # populated after REWARD_VARIANTS
+
 REWARD_VARIANTS = [
     "full",                 # format + fine-grained correctness (default)
     "format_only",          # structure reward only
@@ -23,6 +25,36 @@ REWARD_VARIANTS = [
     "length_bonus",         # full + explicit length reward (ablation: harmful)
     "format_dominant",      # format weight > correctness weight
 ]
+
+
+EXTENDED_REWARD_VARIANTS = REWARD_VARIANTS + [
+    "cost_aware",          # full - budget overrun & deprecated-tool penalty
+    "sla_conformal",       # full - calibrated cost/latency risk penalty
+    "state_consistent",    # full + explicit stale-memory invalidation F1
+]
+
+
+def _risk_terms(action: dict | None, gold: dict, risk: dict | None) -> tuple[float, float, float, float]:
+    """Return (cost_excess, sla_excess, deprecated, belief_f1)."""
+    risk = risk or {}
+    tool = str(action.get("tool", "")) if action else ""
+    c = float((risk.get("cost_usd") or {}).get(tool, 0.0))
+    l = float((risk.get("latency_ms") or {}).get(tool, 0.0))
+    budget = float(risk.get("budget_usd", 1e9))
+    sla = float(risk.get("sla_ms", 1e9))
+    cost_excess = max(0.0, (c - budget) / max(budget, 1e-6))
+    sla_excess = max(0.0, (l - sla) / max(sla, 1e-6))
+    deprecated = float(tool in set(risk.get("deprecated") or []))
+
+    upd = (action or {}).get("memory_update") or {}
+    pred = set(str(x) for x in (upd.get("invalidate", []) if isinstance(upd, dict) else []))
+    gold_upd = (gold.get("memory_update") or {}) if isinstance(gold, dict) else {}
+    gb = set(str(x) for x in (risk.get("belief_gold") or gold_upd.get("invalidate") or []))
+    tp, fp, fn = len(pred & gb), len(pred - gb), len(gb - pred)
+    prec = tp / (tp + fp) if tp + fp else 0.0
+    rec = tp / (tp + fn) if tp + fn else 0.0
+    bf1 = 2 * prec * rec / (prec + rec) if prec + rec else (1.0 if not gb and not pred else 0.0)
+    return min(1.0, cost_excess), min(1.0, sla_excess), deprecated, bf1
 
 
 def parse_action(text: str) -> dict | None:
@@ -84,12 +116,27 @@ def fine_correctness(action: dict | None, gold: dict) -> float:
     return 0.4 * tool_jaccard + 0.2 * name_score + 0.4 * value_score
 
 
-def compute_reward(text: str, gold: dict, variant: str = "full") -> float:
-    """Return reward in [0, 1] (length_bonus may slightly exceed 1 by design)."""
+def compute_reward(text: str, gold: dict, variant: str = "full", *, risk: dict | None = None) -> float:
+    """Return reward in [0, 1] (length_bonus may slightly exceed 1 by design).
+
+    The three extended variants require a `risk` profile (cost, latency,
+    deprecated tools, belief gold); without one they gracefully fall back to
+    `full` so legacy callers remain compatible.
+    """
     action = parse_action(text)
     fmt = structure_reward(text, action)
     corr = fine_correctness(action, gold)
     exact = float(action == gold)
+    if variant in ("cost_aware", "sla_conformal", "state_consistent"):
+        base = 0.5 * fmt + 0.5 * corr
+        if risk is None:
+            return base
+        cost_excess, sla_excess, deprecated, bf1 = _risk_terms(action, gold, risk)
+        if variant == "cost_aware":
+            return max(0.0, base - 0.4 * cost_excess - 0.4 * deprecated)
+        if variant == "sla_conformal":
+            return max(0.0, base - 0.3 * sla_excess - 0.3 * cost_excess - 0.4 * deprecated)
+        return min(1.05, max(0.0, base + 0.15 * bf1 - 0.35 * deprecated))
     if variant == "format_only":
         return fmt
     if variant == "correctness_only":

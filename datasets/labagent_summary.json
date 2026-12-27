@@ -1,0 +1,14 @@
+{
+  "source_runs": 25,
+  "tasks": 31,
+  "diagnostic_tasks": 6,
+  "metric_tasks": 25,
+  "error_classes": {
+    "IndexError": 2,
+    "SyntaxError": 4
+  },
+  "split": {
+    "train": 26,
+    "eval": 5
+  }
+}

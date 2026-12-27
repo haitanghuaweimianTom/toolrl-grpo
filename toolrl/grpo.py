@@ -19,6 +19,8 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 
 from .data import ToolTask, format_prompt
 from .reward import compute_reward
+from .risk import risk_profile_for_task
+from .stateful import StatefulToolTask, format_stateful_prompt
 
 
 class GRPOConfig:
@@ -93,7 +95,11 @@ def train_grpo(tasks: list[ToolTask], cfg: GRPOConfig, tokenizer=None, model=Non
     for step in range(cfg.steps):
         idx = rng.choice(len(tasks), size=cfg.batch_prompts, replace=False)
         batch_tasks = [tasks[int(i)] for i in idx]
-        prompts = [format_prompt(t, tokenizer) for t in batch_tasks]
+        prompts = [
+            format_stateful_prompt(t, tokenizer) if isinstance(t, StatefulToolTask)
+            else format_prompt(t, tokenizer)
+            for t in batch_tasks
+        ]
         enc = tokenizer(prompts, return_tensors="pt", padding=True, truncation=True, max_length=384).to(device)
         prompt_len = enc["input_ids"].shape[1]
 
@@ -114,8 +120,13 @@ def train_grpo(tasks: list[ToolTask], cfg: GRPOConfig, tokenizer=None, model=Non
         texts = tokenizer.batch_decode(gen[:, :, prompt_len:].reshape(-1, gen.shape[-1] - prompt_len), skip_special_tokens=True)
 
         rewards = np.array(
-            [compute_reward(t, batch_tasks[i // cfg.group_size].gold, cfg.reward_variant)
-             for i, t in enumerate(texts)],
+            [
+                compute_reward(
+                    t, batch_tasks[i // cfg.group_size].gold, cfg.reward_variant,
+                    risk=risk_profile_for_task(batch_tasks[i // cfg.group_size]),
+                )
+                for i, t in enumerate(texts)
+            ],
             dtype=np.float32,
         ).reshape(cfg.batch_prompts, cfg.group_size)
         advantages = (rewards - rewards.mean(axis=1, keepdims=True)) / (rewards.std(axis=1, keepdims=True) + 1e-6)

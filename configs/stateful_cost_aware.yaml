@@ -1,0 +1,22 @@
+# State-aware tool calling with cost/SLA risk calibration
+seed: 7
+model_path: models/Qwen2.5-1.5B-Instruct
+out_dir: results
+train_n: 1200
+eval_n: 120
+stateful_train_n: 400
+stateful_eval_n: 120
+steps: 60
+group_size: 4
+batch_prompts: 2
+lr: 1.0e-5
+max_new_tokens: 96
+temperature: 0.9
+lora_r: 16
+lora_alpha: 32
+reward_variant: cost_aware
+min_reward: 0.9
+target_risk: 0.10
+confidence: 0.90
+max_risk: 0.55
+labagent_outputs: ""

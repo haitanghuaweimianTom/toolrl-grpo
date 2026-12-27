@@ -1,0 +1,8 @@
+# State-aware suite with explicit memory-invalidation reward
+seed: 7
+model_path: models/Qwen2.5-1.5B-Instruct
+reward_variant: state_consistent
+stateful_train_n: 400
+stateful_eval_n: 120
+steps: 60
+labagent_outputs: ""

@@ -1,0 +1,50 @@
+{
+  "suite": "stateful",
+  "task_count": 400,
+  "config": {
+    "model_path": "models/Qwen2.5-1.5B-Instruct",
+    "output_dir": "checkpoints/stateful_grpo",
+    "reward_variant": "state_consistent",
+    "group_size": 4,
+    "batch_prompts": 2,
+    "steps": 25,
+    "lr": 1e-05,
+    "max_new_tokens": 96,
+    "temperature": 0.9,
+    "clip_eps": 0.2,
+    "seed": 7,
+    "lora_r": 16,
+    "lora_alpha": 32
+  },
+  "history": [
+    {
+      "step": 0,
+      "mean_reward": 0.48124998807907104,
+      "reward_std": 0.2149672955274582,
+      "loss": 0.0371633917093277,
+      "elapsed_s": 6.3
+    },
+    {
+      "step": 10,
+      "mean_reward": 0.2874999940395355,
+      "reward_std": 0.28912582993507385,
+      "loss": -0.16336289048194885,
+      "elapsed_s": 64.6
+    },
+    {
+      "step": 20,
+      "mean_reward": 0.40416663885116577,
+      "reward_std": 0.2616387903690338,
+      "loss": -0.22646912932395935,
+      "elapsed_s": 122.8
+    },
+    {
+      "step": 24,
+      "mean_reward": 0.5499999523162842,
+      "reward_std": 0.18027755618095398,
+      "loss": -0.13886356353759766,
+      "elapsed_s": 146.5
+    }
+  ],
+  "elapsed_s": 146.7
+}

@@ -1,0 +1,19 @@
+{
+  "suite": "stateful",
+  "n": 60,
+  "gold_oracle": false,
+  "ablation": {
+    "full": 0.9267,
+    "format_only": 1.0,
+    "correctness_only": 0.8533,
+    "bundled_match": 0.1833,
+    "jaccard_tool": 1.0,
+    "weighted_fine": 0.8827,
+    "no_length": 0.9267,
+    "length_bonus": 0.93,
+    "format_dominant": 0.956,
+    "cost_aware": 0.9267,
+    "sla_conformal": 0.9267,
+    "state_consistent": 0.9833
+  }
+}

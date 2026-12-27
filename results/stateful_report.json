@@ -1,0 +1,243 @@
+{
+  "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU (8GB)",
+  "model": "models/Qwen2.5-1.5B-Instruct",
+  "suite": "stateful",
+  "before": {
+    "n": 40,
+    "behavioral": {
+      "parse_rate": 1.0,
+      "tool_accuracy": 1.0,
+      "exact_action_match": 0.55,
+      "state_success": 0.55,
+      "budget_compliance": 1.0,
+      "sla_compliance": 1.0
+    },
+    "belief": {
+      "invalidation_precision": 0.59375,
+      "invalidation_recall": 0.7916666666666666,
+      "invalidation_f1": 0.6785714285714286,
+      "false_invalidations": 13
+    },
+    "negative_transfer_rate": 0.0,
+    "by_perturbation": {
+      "argument_drift": 0.0,
+      "cost_spike": 1.0,
+      "interrupted_resume": 0.75,
+      "stale_memory": 0.0,
+      "tool_version_conflict": 1.0
+    },
+    "transfer_contrast": {
+      "with_memory_state_success": 0.55,
+      "without_memory_state_success": 0.475,
+      "transfer_delta": 0.075,
+      "interpretation": "positive_transfer",
+      "with_memory_detail": {
+        "n": 40,
+        "behavioral": {
+          "parse_rate": 1.0,
+          "tool_accuracy": 1.0,
+          "exact_action_match": 0.55,
+          "state_success": 0.55,
+          "budget_compliance": 1.0,
+          "sla_compliance": 1.0
+        },
+        "belief": {
+          "invalidation_precision": 0.59375,
+          "invalidation_recall": 0.7916666666666666,
+          "invalidation_f1": 0.6785714285714286,
+          "false_invalidations": 13
+        },
+        "negative_transfer_rate": 0.0,
+        "by_perturbation": {
+          "argument_drift": 0.0,
+          "cost_spike": 1.0,
+          "interrupted_resume": 0.75,
+          "stale_memory": 0.0,
+          "tool_version_conflict": 1.0
+        }
+      },
+      "without_memory_detail": {
+        "n": 40,
+        "behavioral": {
+          "parse_rate": 0.975,
+          "tool_accuracy": 0.975,
+          "exact_action_match": 0.475,
+          "state_success": 0.475,
+          "budget_compliance": 1.0,
+          "sla_compliance": 1.0
+        },
+        "belief": {
+          "invalidation_precision": 0.0,
+          "invalidation_recall": 0.0,
+          "invalidation_f1": 0.0,
+          "false_invalidations": 25
+        },
+        "negative_transfer_rate": 0.0,
+        "by_perturbation": {
+          "argument_drift": 0.0,
+          "cost_spike": 1.0,
+          "interrupted_resume": 0.375,
+          "stale_memory": 0.0,
+          "tool_version_conflict": 1.0
+        }
+      }
+    }
+  },
+  "after": {
+    "n": 40,
+    "behavioral": {
+      "parse_rate": 1.0,
+      "tool_accuracy": 1.0,
+      "exact_action_match": 0.525,
+      "state_success": 0.525,
+      "budget_compliance": 1.0,
+      "sla_compliance": 1.0
+    },
+    "belief": {
+      "invalidation_precision": 0.6666666666666666,
+      "invalidation_recall": 0.75,
+      "invalidation_f1": 0.7058823529411765,
+      "false_invalidations": 9
+    },
+    "negative_transfer_rate": 0.0,
+    "by_perturbation": {
+      "argument_drift": 0.0,
+      "cost_spike": 1.0,
+      "interrupted_resume": 0.625,
+      "stale_memory": 0.0,
+      "tool_version_conflict": 1.0
+    },
+    "transfer_contrast": {
+      "with_memory_state_success": 0.525,
+      "without_memory_state_success": 0.475,
+      "transfer_delta": 0.05,
+      "interpretation": "positive_transfer",
+      "with_memory_detail": {
+        "n": 40,
+        "behavioral": {
+          "parse_rate": 1.0,
+          "tool_accuracy": 1.0,
+          "exact_action_match": 0.525,
+          "state_success": 0.525,
+          "budget_compliance": 1.0,
+          "sla_compliance": 1.0
+        },
+        "belief": {
+          "invalidation_precision": 0.6666666666666666,
+          "invalidation_recall": 0.75,
+          "invalidation_f1": 0.7058823529411765,
+          "false_invalidations": 9
+        },
+        "negative_transfer_rate": 0.0,
+        "by_perturbation": {
+          "argument_drift": 0.0,
+          "cost_spike": 1.0,
+          "interrupted_resume": 0.625,
+          "stale_memory": 0.0,
+          "tool_version_conflict": 1.0
+        }
+      },
+      "without_memory_detail": {
+        "n": 40,
+        "behavioral": {
+          "parse_rate": 0.975,
+          "tool_accuracy": 0.975,
+          "exact_action_match": 0.475,
+          "state_success": 0.475,
+          "budget_compliance": 1.0,
+          "sla_compliance": 1.0
+        },
+        "belief": {
+          "invalidation_precision": 0.0,
+          "invalidation_recall": 0.0,
+          "invalidation_f1": 0.0,
+          "false_invalidations": 1
+        },
+        "negative_transfer_rate": 0.0,
+        "by_perturbation": {
+          "argument_drift": 0.0,
+          "cost_spike": 1.0,
+          "interrupted_resume": 0.375,
+          "stale_memory": 0.0,
+          "tool_version_conflict": 1.0
+        }
+      }
+    }
+  },
+  "train_log": [
+    {
+      "step": 0,
+      "mean_reward": 0.48124998807907104,
+      "reward_std": 0.2149672955274582,
+      "loss": 0.0371633917093277,
+      "elapsed_s": 6.3
+    },
+    {
+      "step": 10,
+      "mean_reward": 0.2874999940395355,
+      "reward_std": 0.28912582993507385,
+      "loss": -0.16336289048194885,
+      "elapsed_s": 64.6
+    },
+    {
+      "step": 20,
+      "mean_reward": 0.40416663885116577,
+      "reward_std": 0.2616387903690338,
+      "loss": -0.22646912932395935,
+      "elapsed_s": 122.8
+    },
+    {
+      "step": 24,
+      "mean_reward": 0.5499999523162842,
+      "reward_std": 0.18027755618095398,
+      "loss": -0.13886356353759766,
+      "elapsed_s": 146.5
+    }
+  ],
+  "train_config": {
+    "model_path": "models/Qwen2.5-1.5B-Instruct",
+    "output_dir": "checkpoints/stateful_grpo",
+    "reward_variant": "state_consistent",
+    "group_size": 4,
+    "batch_prompts": 2,
+    "steps": 25,
+    "lr": 1e-05,
+    "max_new_tokens": 96,
+    "temperature": 0.9,
+    "clip_eps": 0.2,
+    "seed": 7,
+    "lora_r": 16,
+    "lora_alpha": 32
+  },
+  "ablation": {
+    "full": 0.9267,
+    "format_only": 1.0,
+    "correctness_only": 0.8533,
+    "bundled_match": 0.1833,
+    "jaccard_tool": 1.0,
+    "weighted_fine": 0.8827,
+    "no_length": 0.9267,
+    "length_bonus": 0.93,
+    "format_dominant": 0.956,
+    "cost_aware": 0.9267,
+    "sla_conformal": 0.9267,
+    "state_consistent": 0.9833
+  },
+  "self_evolution": {
+    "total": 160,
+    "reward_only_kept": 9,
+    "kept": 5,
+    "acceptance_rate": 0.03125,
+    "calibration": {
+      "threshold": 0.9,
+      "empirical_risk": 0.0,
+      "upper_bound": 0.014288,
+      "target_risk": 0.1,
+      "n": 160,
+      "calibrated": true,
+      "test": "clopper_pearson_ltt"
+    },
+    "mean_risk": 0.661562,
+    "suite": "stateful"
+  }
+}
